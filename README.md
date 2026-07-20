@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/project-banner.png" alt="RAG Chatbot with Semantic Memory Banner" width="100%">
+</p>
+
 # 🧠 RAG Chatbot with Semantic Memory
 
 A Retrieval-Augmented Generation (RAG) chatbot that remembers previous conversations using semantic search instead of simple keyword matching.
